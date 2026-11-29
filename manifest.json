@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "ChatGPT Library Cleaner",
+  "version": "1.3.1",
+  "description": "Bulk deletes ChatGPT Library items with a set delay and stops on errors without retrying.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvWbc/Nhw8pUM5CVYA3k9Y6wcLMBk4rDLeHzzBQNwI+l3GrP4/2MZP8nkaB7Pc+z/+/tzLgqGc5OarThCQb+i9tCywTQxiaUn1bx0xtqv9Ys0j/Nx1q9vTd4OfcJlG7I+98TGITi5iZuqGvKdbxofjZ3GfUYD3XFhuBEIsJ4GPvFpN2dpWXul30UAkhV7JaNPdl3+43E22S6A3k04rBkzzSMxD8LAbClY4yQ5X3Z3R7LGA7Qjkf9WIbOu2ht1vcKgzUN6koV+ve2ena969xy2Je9hwn7rpRIOk9h/s4JGgFljVvqG+omcsiCQKtA9aBVgQzGi3k/HhLgxjVQSqIauuwIDAQAB",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/library*",
+        "https://chatgpt.com/space/files*"
+      ],
+      "js": [
+        "library-cleaner.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
